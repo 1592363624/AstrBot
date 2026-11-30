@@ -44,7 +44,7 @@
   "github_monitor_shell": {
     "name": "github_monitor_shell",
     "desc": "定时监控GitHub仓库commit变化并发送通知,还能查询仓库所有open的Issue方便管理问题",
-    "version": "1.6.1",
+    "version": "1.6.2",
     "author": "Shell",
     "repo": "https://github.com/1592363624/astrbot_plugin_github_monitor_shell",
     "display_name": "GitHub监控插件",
@@ -189,8 +189,8 @@
   },
   "astrbot_plugin_qq_operater_shell": {
     "name": "astrbot_plugin_qq_operater_shell",
-    "desc": "【仅QQ】调用QQ接口来实现QQ群操作管理等行为",
-    "version": "1.6.2",
+    "desc": "反馈待办管理,茄子模仿者,群签到,资料卡,一堆奇奇怪怪可能好用，也可能好玩的小功能。",
+    "version": "1.10.0",
     "author": "Shell",
     "repo": "https://github.com/1592363624/astrbot_plugin_qq_operater_shell",
     "display_name": "QQ操作插件",
