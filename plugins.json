@@ -1,4 +1,24 @@
 {
+  "astrbot_plugin_QQGM": {
+    "name": "astrbot_plugin_QQGM",
+    "desc": "集群管功能与AI智能审核于一体的综合群管理插件，可指定审核专用LLM，WebUI管理面板实时监控。",
+    "version": "v1.0.5",
+    "author": "Shell",
+    "repo": "https://github.com/1592363624/astrbot_plugin_QQGM",
+    "display_name": "QQ智能群管",
+    "social_link": "",
+    "tags": [
+      "群管理",
+      "内容审核",
+      "AI审核",
+      "防刷屏",
+      "WebUI"
+    ],
+    "logo": "",
+    "pinned": false,
+    "stars": 0,
+    "updated_at": ""
+  },
   "astrbot_plugin_SteamSaleTracker": {
     "name": "astrbot_plugin_SteamSaleTracker",
     "desc": "这是一个 Steam 游戏价格监控插件。",
@@ -20,6 +40,20 @@
     "author": "Shell",
     "repo": "https://github.com/1592363624/astrbot_plugin_batchrecall",
     "display_name": "批量撤回",
+    "social_link": "",
+    "tags": [],
+    "logo": "",
+    "pinned": false,
+    "stars": 0,
+    "updated_at": ""
+  },
+  "astrbot_plugin_cloud_review_monitor": {
+    "name": "astrbot_plugin_cloud_review_monitor",
+    "desc": "监控 AstrBot Cloud 插件市场名下插件的审核状态与完整版本历史（含已隐藏插件、历史被拒版本及原因）；持久 CookieJar + 每轮 /auth/me 保活，状态变化与 Cookie 失效推送到 QQ",
+    "version": "1.1.1",
+    "author": "Shell",
+    "repo": "https://github.com/1592363624/astrbot_plugin_cloud_review_monitor",
+    "display_name": "AstrBot审核监控",
     "social_link": "",
     "tags": [],
     "logo": "",
@@ -64,26 +98,6 @@
     "display_name": "入群网页验证插件",
     "social_link": "",
     "tags": [],
-    "logo": "",
-    "pinned": false,
-    "stars": 0,
-    "updated_at": ""
-  },
-  "astrbot_plugin_group_guardian": {
-    "name": "astrbot_plugin_group_guardian",
-    "desc": "集28项群管功能与AI智能审核于一体的综合群管理插件。支持禁言/踢人/全体禁言/群名片/公告/群文件/精华消息/群打卡等完整群管工具集；内置智能审核系统：正则初筛+30条上下文+LLM二次判断，精准识别骂人/广告/色情/暴恐/涉枪涉爆/政治敏感/违规网址等违规内容；支持合并转发消息审核、OCR识图审核（3种内置提示词模板+自定义提示词+WebUI下拉选择视觉模型）、QQ收藏/JSON卡片自动撤回；支持外置SQLite词库，每个功能独立开关，群白名单/黑名单，管理员内容审核豁免可选（默认参与审核），可指定审核专用LLM，WebUI管理面板实时监控。",
-    "version": "v2.8.12",
-    "author": "zhaisir",
-    "repo": "https://github.com/1592363624/astrbot_plugin_group_guardian",
-    "display_name": "QQ群智能守护者",
-    "social_link": "",
-    "tags": [
-      "群管理",
-      "内容审核",
-      "AI审核",
-      "防刷屏",
-      "WebUI"
-    ],
     "logo": "",
     "pinned": false,
     "stars": 0,
@@ -189,11 +203,11 @@
   },
   "astrbot_plugin_qq_operater_shell": {
     "name": "astrbot_plugin_qq_operater_shell",
-    "desc": "反馈待办管理,茄子模仿者,群签到,资料卡,一堆奇奇怪怪可能好用，也可能好玩的小功能。",
-    "version": "1.10.0",
+    "desc": "反馈待办管理,茄子模仿者,群签到,报时,资料卡,一堆奇奇怪怪可能好用，也可能好玩的小功能。",
+    "version": "1.12.1",
     "author": "Shell",
     "repo": "https://github.com/1592363624/astrbot_plugin_qq_operater_shell",
-    "display_name": "QQ操作插件",
+    "display_name": "QQ多功能便捷插件",
     "social_link": "",
     "tags": [],
     "logo": "",
