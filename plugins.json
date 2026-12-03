@@ -49,8 +49,8 @@
   },
   "astrbot_plugin_cloud_review_monitor": {
     "name": "astrbot_plugin_cloud_review_monitor",
-    "desc": "监控 AstrBot Cloud 插件市场名下插件的审核状态与完整版本历史（含已隐藏插件、历史被拒版本及原因）；持久 CookieJar + 每轮 /auth/me 保活，状态变化与 Cookie 失效推送到 QQ",
-    "version": "1.1.1",
+    "desc": "监控 AstrBot Cloud 插件市场名下插件的审核状态、完整版本历史与下载/点赞/星标（GitHub Star）变化（含已隐藏插件、历史被拒版本及原因）；持久 CookieJar + 每轮 /auth/me 保活，状态与计数变化、Cookie 失效推送到 QQ",
+    "version": "1.2.2",
     "author": "Shell",
     "repo": "https://github.com/1592363624/astrbot_plugin_cloud_review_monitor",
     "display_name": "AstrBot审核监控",
@@ -162,7 +162,7 @@
   "astrbot_plugin_no_wake": {
     "name": "astrbot_plugin_no_wake",
     "desc": "允许机器人不需要唤醒词即可触发指令，支持动态开关",
-    "version": "1.1.1",
+    "version": "1.2.0",
     "author": "Shell",
     "repo": "https://github.com/1592363624/astrbot_plugin_no_wake",
     "display_name": "免唤醒词插件",
