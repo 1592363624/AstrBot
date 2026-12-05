@@ -4,10 +4,18 @@
 
 ---
 
+### 2026-12-06 01:38:17
+
+  - **[更新]** `astrbot_plugin_QQGM` v1.0.5 -> v1.1.2
+  - **[更新]** `astrbot_plugin_qq_operater_shell` v1.12.1 -> v1.12.2
+
+
+
 ### 2026-12-03 23:26:36
 
   - **[更新]** `astrbot_plugin_cloud_review_monitor` v1.1.1 -> v1.2.2
   - **[更新]** `astrbot_plugin_no_wake` v1.1.1 -> v1.2.0
+
 
 
 
@@ -21,10 +29,12 @@
 
 
 
+
 ### 2026-12-01 07:50:26
 
   - **[更新]** `github_monitor_shell` v1.6.1 -> v1.6.2
   - **[更新]** `astrbot_plugin_qq_operater_shell` v1.6.2 -> v1.10.0
+
 
 
 
@@ -39,9 +49,11 @@
 
 
 
+
 ### 2026-11-11 18:05:40
 
   - **[更新]** `astrbot_plugin_batchrecall` v1.1.3 -> v1.1.4
+
 
 
 
@@ -60,9 +72,11 @@
 
 
 
+
 ### 2026-10-27 21:49:02
 
   - **[更新]** `github_monitor_shell` v1.5.0 -> v1.6.0
+
 
 
 
@@ -85,23 +99,10 @@
 
 
 
+
 ### 2026-10-27 02:16:47
 
   - **[更新]** `astrbot_plugin_qq_operater_shell` v1.6.1 -> v1.6.2
-
-
-
-
-
-
-
-
-
-
-
-### 2026-10-26 00:57:35
-
-  - **[更新]** `astrbot_plugin_qq_operater_shell` v1.6.0 -> v1.6.1
 
 
 
