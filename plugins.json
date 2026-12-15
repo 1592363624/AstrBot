@@ -2,7 +2,7 @@
   "astrbot_plugin_QQGM": {
     "name": "astrbot_plugin_QQGM",
     "desc": "集群管功能与AI智能审核于一体的综合群管理插件，可指定审核专用LLM，WebUI管理面板实时监控。",
-    "version": "v1.1.4",
+    "version": "v1.2.0",
     "author": "Shell",
     "repo": "https://github.com/1592363624/astrbot_plugin_QQGM",
     "display_name": "QQ智能群管",
