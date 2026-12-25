@@ -4,6 +4,28 @@
 
 ---
 
+### 2026-12-26 05:48:50
+
+  - **[新增]** `astrbot_plugin_QQGM` v1.2.2
+  - **[新增]** `astrbot_plugin_SteamSaleTracker` v1.1.2
+  - **[新增]** `astrbot_plugin_batchrecall` v1.1.4
+  - **[新增]** `astrbot_plugin_cloud_review_monitor` v1.2.3
+  - **[新增]** `astrbot_plugin_drift_bottle` v1.3.3
+  - **[新增]** `github_monitor_shell` v1.7.0
+  - **[新增]** `astrbot_plugin_group_geetest_verify` v1.3.3
+  - **[新增]** `astrbot_plugin_help` v1.1.4
+  - **[新增]** `astrbot_plugin_help_typst` v1.0.0
+  - **[新增]** `astrbot_plugin_minecraft_monitor` v2.1.1
+  - **[新增]** `astrbot_plugin_no_wake` v1.2.0
+  - **[新增]** `astrbot_plugin_qq_enhance` v1.12.0
+  - **[新增]** `qq_group_sign` v2.3.0
+  - **[新增]** `Rcon连接插件` v1.4.0
+  - **[新增]** `astrbot_plugin_box` v1.3.1
+  - **[新增]** `steam_status_monitor_shell` v2.4.0
+  - **[新增]** `重生之凡人修仙` v0.0.3
+
+
+
 ### 2026-12-26 00:57:25
 
   - **[移除]** `astrbot_plugin_QQGM` (原版本: v1.2.1)
@@ -26,6 +48,7 @@
 
 
 
+
 ### 2026-12-25 17:43:33
 
   - **[更新]** `astrbot_plugin_QQGM` v1.2.0 -> v1.2.1
@@ -34,9 +57,11 @@
 
 
 
+
 ### 2026-12-15 20:20:52
 
   - **[更新]** `astrbot_plugin_QQGM` v1.1.4 -> v1.2.0
+
 
 
 
@@ -54,10 +79,12 @@
 
 
 
+
 ### 2026-12-06 22:56:35
 
   - **[更新]** `astrbot_plugin_QQGM` v1.1.2 -> v1.1.3
   - **[更新]** `astrbot_plugin_cloud_review_monitor` v1.2.2 -> v1.2.3
+
 
 
 
@@ -77,10 +104,12 @@
 
 
 
+
 ### 2026-12-03 23:26:36
 
   - **[更新]** `astrbot_plugin_cloud_review_monitor` v1.1.1 -> v1.2.2
   - **[更新]** `astrbot_plugin_no_wake` v1.1.1 -> v1.2.0
+
 
 
 
@@ -106,24 +135,11 @@
 
 
 
+
 ### 2026-12-01 07:50:26
 
   - **[更新]** `github_monitor_shell` v1.6.1 -> v1.6.2
   - **[更新]** `astrbot_plugin_qq_operater_shell` v1.6.2 -> v1.10.0
-
-
-
-
-
-
-
-
-
-
-
-### 2026-11-30 22:07:51
-
-  - **[更新]** `astrbot_plugin_group_guardian` v2.6.1 -> v2.8.12
 
 
 
