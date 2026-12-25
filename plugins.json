@@ -2,7 +2,7 @@
   "astrbot_plugin_QQGM": {
     "name": "astrbot_plugin_QQGM",
     "desc": "集群管功能与AI智能审核于一体的综合群管理插件，可指定审核专用LLM，WebUI管理面板实时监控。",
-    "version": "v1.2.0",
+    "version": "v1.2.1",
     "author": "Shell",
     "repo": "https://github.com/1592363624/astrbot_plugin_QQGM",
     "display_name": "QQ智能群管",
@@ -204,7 +204,7 @@
   "astrbot_plugin_qq_operater_shell": {
     "name": "astrbot_plugin_qq_operater_shell",
     "desc": "反馈待办管理,茄子模仿者,群签到,报时,资料卡,一堆奇奇怪怪可能好用，也可能好玩的小功能。",
-    "version": "1.12.3",
+    "version": "1.12.5",
     "author": "Shell",
     "repo": "https://github.com/1592363624/astrbot_plugin_qq_operater_shell",
     "display_name": "QQ多功能便捷插件",
